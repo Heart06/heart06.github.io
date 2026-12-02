@@ -18,7 +18,9 @@ body{background:#f8faf9}
 @media(max-width:670px){.portrait-hero{grid-template-columns:1fr;margin:16px 0;gap:0}.portrait{grid-row:1;height:clamp(170px,48vw,255px);min-height:0;object-position:60% 37%}.intro-copy{padding:20px 22px}.signature{font-size:20px;margin:3px 0 10px}.intro-copy .role{margin:0 0 3px}.timeline li{grid-template-columns:1fr;gap:2px;padding-bottom:20px}}
 
 .prose p,.timeline p,details p{max-width:40em;font-size:1rem;line-height:1.85}
-.prose p+p{margin-top:.85em}
+.prose{display:grid;grid-template-columns:minmax(0,40rem);justify-content:center;row-gap:.85rem}
+.prose[hidden]{display:none}
+.prose > h2,.prose > p{margin:0;max-width:none}
 .intro-copy h1+p,.intro-copy p+p{margin-top:.65em}
 .panel summary{font-size:1.0625rem;line-height:1.6}
 @media(max-width:380px){nav a{padding-inline:5px}}
